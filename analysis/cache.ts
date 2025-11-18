@@ -2,10 +2,10 @@
  * LLM response caching using SHA256 hashes
  */
 
-import { createHash } from 'crypto';
 import { promises as fs } from 'fs';
 import { VolleyAnalysis, CacheEntry } from '../types';
 import * as path from 'path';
+import { sha256 } from 'js-sha256';
 
 /**
  * Cache manager for LLM responses
@@ -23,7 +23,7 @@ export class LLMCache {
    * Generate cache key from volley text
    */
   private generateKey(text: string): string {
-    return createHash('sha256').update(text).digest('hex');
+    return sha256(text);
   }
 
   /**
