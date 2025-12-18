@@ -39,6 +39,9 @@ export { analyzeRelationship } from './ai/relationship_analysis';
 // Response Suggestions
 export { generateResponseSuggestions } from './ai/response_suggester';
 
+// Coaching
+// export { sendCoachMessage, extractGoalFromConversation, type CoachMessage } from './ai/coaching';
+
 // ===================================================================
 // HEALTH EXPORTS - Relationship health scoring
 // ===================================================================
