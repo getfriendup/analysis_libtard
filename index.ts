@@ -182,6 +182,10 @@ export class AnalysisEngine {
 // Export types
 export * from './types';
 
+// AI Provider
+export { getAI, resetProvider } from './ai/provider';
+export type { AIProvider, AIChat, AIResponse, AIFunctionCall, FunctionDeclaration, GenerateContentConfig } from './ai/provider';
+
 // Export utility functions
 export {
   // Segmentation
