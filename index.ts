@@ -186,6 +186,23 @@ export * from './types';
 export { getAI, resetProvider } from './ai/provider';
 export type { AIProvider, AIChat, AIResponse, AIFunctionCall, FunctionDeclaration, GenerateContentConfig } from './ai/provider';
 
+// Cache
+export { LLMCacheRN } from './ai/cache';
+
+// AI Analysis functions
+export { analyzeRelationship } from './ai/relationship_analysis';
+export { GeminiAnalyzer } from './analysis/gemini';
+export { analyzeContactsImportanceBatch } from './ai/contact_importance_analysis';
+export { calculateAllContactsImportance } from './importance/calculate_importance';
+export { generateResponseSuggestions } from './ai/response_suggester';
+
+// Gamification
+export { performInitialAnalysis } from './gamification/onboarding/initial_analyzer';
+export { generateQuestGuidelines, generateVIPGuidelines } from './gamification/onboarding/guidelines_generator';
+
+// Scoring
+export { scoreMessage, scoreMessages } from './gamification/scoring/message_scorer';
+
 // Export utility functions
 export {
   // Segmentation
